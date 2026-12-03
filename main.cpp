@@ -28,16 +28,37 @@ void collect_triples() {
     (void)total;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void digit_count() {
+    int n = 1234567;
+    int digits = 0;
+    while (n > 0) { digits += 1; n /= 10; }
+    (void)digits;
+}
+
 extern "C" int verdant_canyon();
-extern "C" void gentle_prism();
-extern "C" void cedar_quartz();
+extern "C" void placid_delta();
+extern "C" void placid_boulder();
 
 int main() {
     sum_range();
     cube_value();
     factorial_sum();
     collect_triples();
-    gentle_prism();
-    cedar_quartz();
+    least_multiple();
+    digit_count();
+    placid_delta();
+    placid_boulder();
     return verdant_canyon();
 }

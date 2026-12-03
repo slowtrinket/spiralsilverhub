@@ -47,9 +47,27 @@ void digit_count() {
     (void)digits;
 }
 
+void center_digit() {
+    int n = 98765;
+    int digits = 0;
+    int temp = n;
+    while (temp > 0) { digits += 1; temp /= 10; }
+    for (int i = 1; i < digits / 2; ++i) n /= 10;
+    int center = n % 10;
+    (void)center;
+}
+
+void triangular_number() {
+    int n = 12;
+    int tri = n * (n + 1) / 2;
+    (void)tri;
+}
+
 extern "C" int verdant_canyon();
-extern "C" void placid_delta();
-extern "C" void placid_boulder();
+extern "C" void frost_prism();
+extern "C" void prime_harbor();
+extern "C" void swift_summit();
+extern "C" void cedar_summit();
 
 int main() {
     sum_range();
@@ -58,7 +76,11 @@ int main() {
     collect_triples();
     least_multiple();
     digit_count();
-    placid_delta();
-    placid_boulder();
+    center_digit();
+    triangular_number();
+    frost_prism();
+    prime_harbor();
+    swift_summit();
+    cedar_summit();
     return verdant_canyon();
 }
